@@ -1,0 +1,14 @@
+compartment	left	right
+Rart	7000	7000
+Cart	0.0001	0.0001
+Vart0	15	15
+Rcap	6000	6000
+Ccap	0.00001	0.00001
+Vcap0	10	10
+Rvnl	1000	1000
+Cvnl	0.001	0.001
+Vvnl0	70	70
+Rvn	500	500
+Rstrl	50	50
+Rbr1	10000000	10000000
+Rbr2	500000	500000

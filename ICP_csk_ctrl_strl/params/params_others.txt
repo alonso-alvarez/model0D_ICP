@@ -1,0 +1,13 @@
+Qty	value
+viscosity	0.01
+density	0.9982
+Kspsss	2E-06
+Psss	6666.6
+Qart_ven_const	0.00583
+Qcap_br_const	0.0005
+Qbr_ven_const	0.0005
+Cskull	1e-14
+urs_Psas0	9.5
+urs_kesas	0.11
+lin_Bssas	2666.4
+lin_Cssas	399.96

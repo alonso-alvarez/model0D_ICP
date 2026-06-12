@@ -1,0 +1,21 @@
+Qty	value
+DCa1	5.
+DCa2	0.5
+tau	20
+Gain	0.0011250112501125
+Vinf	0.
+DTinf	2.
+Tini_inf	100.
+Qartl_ref	9.86
+Qcapl_ref	9.86
+Qvnll_ref	9.86
+Qartr_ref	9.86
+Qcapr_ref	9.86
+Qvnlr_ref	9.86
+Vartl_ref	16.16
+Vcapl_ref	10.04
+Vvnll_ref	29.88
+Vartr_ref	16.16
+Vcapr_ref	10.04
+Vvnlr_ref	29.88
+
